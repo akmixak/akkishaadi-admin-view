@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import "./index.css";
 
-const API_URL = "https://api.jsonbin.io/v3/b/69bff1ddaa77b81da90a29c3/latest";
+const API_URL = "https://api.jsonbin.io/v3/b/69c3add9c3097a1dd55a61b1/latest";
 
 type Guest = {
   name: string;
